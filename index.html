@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mess Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="brand">🍽️ MessMate</div>
+  <nav>
+    <a href="#home">Home</a><a href="#menu">Menu</a><a href="#register">Register</a><a href="#fees">Fees</a>
+  </nav>
+  <section id="home" class="hero-content">
+    <p class="eyebrow">COLLEGE HOSTEL MESS</p>
+    <h1>Good food. Easy management.</h1>
+    <p>View meals, register students and check monthly mess fees in one place.</p>
+    <a class="button light" href="#menu">Explore today's menu</a>
+  </section>
+</header>
+
+<main>
+  <section class="section" id="menu">
+    <div class="section-heading"><p class="eyebrow">WHAT'S COOKING?</p><h2>Weekly food menu</h2></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Day</th><th>Breakfast</th><th>Lunch</th><th>Dinner</th></tr></thead>
+        <tbody>
+          <tr><td>Monday</td><td>Poha & tea</td><td>Rice, dal, salad</td><td>Chapati, bhaji</td></tr>
+          <tr><td>Tuesday</td><td>Upma</td><td>Rice, curry, papad</td><td>Chapati, paneer</td></tr>
+          <tr><td>Wednesday</td><td>Idli & sambar</td><td>Dal rice, salad</td><td>Roti, mixed bhaji</td></tr>
+          <tr><td>Thursday</td><td>Paratha & curd</td><td>Rice, chole</td><td>Chapati, dal</td></tr>
+          <tr><td>Friday</td><td>Misal pav</td><td>Rice, dal, bhaji</td><td>Pulao, raita</td></tr>
+          <tr><td>Saturday</td><td>Dosa & chutney</td><td>Veg pulao</td><td>Chapati, usal</td></tr>
+          <tr><td>Sunday</td><td>Sheera & poori</td><td>Special thali</td><td>Khichdi & kadhi</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section tinted" id="register">
+    <div class="section-heading"><p class="eyebrow">JOIN THE MESS</p><h2>Student registration</h2><p>Enter your details to add a registration to this demo page.</p></div>
+    <form id="registrationForm" class="form-card">
+      <label for="studentName">Student name</label>
+      <input id="studentName" type="text" placeholder="Enter full name" required>
+      <label for="rollNumber">Roll number</label>
+      <input id="rollNumber" type="text" placeholder="e.g. MSC001" required>
+      <label for="mobile">Mobile number</label>
+      <input id="mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" required>
+      <button class="button" type="submit">Register student</button>
+      <p id="formMessage" class="message" role="status"></p>
+    </form>
+    <div class="registered-card">
+      <h3>Registrations in this session</h3>
+      <p class="muted">Demo registrations appear below and are cleared when the page is refreshed.</p>
+      <ul id="studentList"></ul>
+    </div>
+  </section>
+
+  <section class="section" id="fees">
+    <div class="section-heading"><p class="eyebrow">PAYMENT INFORMATION</p><h2>Mess fees</h2></div>
+    <div class="fee-card">
+      <div><p class="muted">Sample monthly fee</p><h3>₹3,000 <small>/ month</small></h3><p>Contact the mess administrator to confirm the current fee and payment method.</p></div>
+      <span class="fee-icon">₹</span>
+    </div>
+    <p class="notice">This is a frontend demonstration. It does not collect payments or store student records in a database.</p>
+  </section>
+</main>
+<footer><p>© 2026 MessMate · College Mess Management System</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
